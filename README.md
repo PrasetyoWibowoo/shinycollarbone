@@ -1,4 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SHINY COLLARBONE
+
+Website brand clothing minimalist — Baju, Hoodie, dan Pin.
+
+Built with **Next.js 16**, **Tailwind CSS v4**, dan **Framer Motion**.
+
+## Stack
+
+- [Next.js](https://nextjs.org) — App Router
+- [Tailwind CSS v4](https://tailwindcss.com)
+- [Framer Motion](https://www.framer.com/motion/)
+- TypeScript
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Buka [http://localhost:3000](http://localhost:3000).
+
+## Build & Deploy
+
+```bash
+npm run build
+npm run start
+```
+
+Deploy otomatis via [Vercel](https://vercel.com) — connect repo, selesai.
+
 
 ## Getting Started
 
